@@ -1,0 +1,26 @@
+Feature: Telegram Bot Smoke Tests # features/telegram_bot_smoke_tests.feature:1
+  As a student user
+  I want to interact with the Telegram bot
+  So that I can manage my study schedule
+  Feature: Telegram Bot Smoke Tests  # features/telegram_bot_smoke_tests.feature:1
+
+  @Smoke
+  Scenario: User receives a welcome message on start command    # features/telegram_bot_smoke_tests.feature:10
+    Given the Telegram bot API is available                     # features/steps/telegram_bot_steps.py:14
+    When the user sends "/start" command                        # features/steps/telegram_bot_steps.py:21
+    Then the bot should respond with message containing "Вітаю" # features/steps/telegram_bot_steps.py:41
+
+  @Smoke
+  Scenario: User sets study group successfully                      # features/telegram_bot_smoke_tests.feature:15
+    Given the Telegram bot API is available                         # features/steps/telegram_bot_steps.py:14
+    When the user sends "/setgroup КС-21" command                   # features/steps/telegram_bot_steps.py:21
+    Then the bot should respond with confirmation for group "КС-21" # features/steps/telegram_bot_steps.py:46
+
+  @Smoke
+  Scenario: User requests today's schedule           # features/telegram_bot_smoke_tests.feature:20
+    Given the Telegram bot API is available          # features/steps/telegram_bot_steps.py:14
+    Given the user has group "КС-21" set             # features/steps/telegram_bot_steps.py:53
+    When the user sends "/today" command             # features/steps/telegram_bot_steps.py:21
+    Then the bot should respond with schedule format # features/steps/telegram_bot_steps.py:59
+    And the response should not be an error          # features/steps/telegram_bot_steps.py:66
+
