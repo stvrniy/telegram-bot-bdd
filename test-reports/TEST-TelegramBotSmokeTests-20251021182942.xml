@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="TelegramBotSmokeTests-20251021182942" tests="3" file=".py" time="103.604" timestamp="2025-10-21T18:31:34" failures="2" errors="1" skipped="0">
+	<testcase classname="TelegramBotSmokeTests" name="test_01_bot_initialization" time="44.556" timestamp="2025-10-21T18:30:27" file="tests\test_telegram_bot_smoke.py" line="18">
+		<!--Тест ініціалізації бота командою /start-->
+		<failure type="AssertionError" message="Тест не пройшов через таймаут: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7b08854]
+	(No symbol) [0x0x7ff6d7b08b1c]
+	(No symbol) [0x0x7ff6d7b5c927]
+	(No symbol) [0x0x7ff6d7b3126f]
+	(No symbol) [0x0x7ff6d7b5968a]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+"><![CDATA[Traceback (most recent call last):
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 31, in test_01_bot_initialization
+    search_input = self.wait.until(
+                   ^^^^^^^^^^^^^^^^
+  File "C:\Users\gnaza\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\support\wait.py", line 101, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7b08854]
+	(No symbol) [0x0x7ff6d7b08b1c]
+	(No symbol) [0x0x7ff6d7b5c927]
+	(No symbol) [0x0x7ff6d7b3126f]
+	(No symbol) [0x0x7ff6d7b5968a]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 65, in test_01_bot_initialization
+    self.fail(f"Тест не пройшов через таймаут: {str(e)}")
+AssertionError: Тест не пройшов через таймаут: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7b08854]
+	(No symbol) [0x0x7ff6d7b08b1c]
+	(No symbol) [0x0x7ff6d7b5c927]
+	(No symbol) [0x0x7ff6d7b3126f]
+	(No symbol) [0x0x7ff6d7b5968a]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+
+]]></failure>
+		<system-out><![CDATA[✓ Відкрито Telegram Web
+]]></system-out>
+	</testcase>
+	<testcase classname="TelegramBotSmokeTests" name="test_02_set_group_command" time="44.868" timestamp="2025-10-21T18:31:16" file="tests\test_telegram_bot_smoke.py" line="67">
+		<!--Тест встановлення групи командою /setgroup-->
+		<failure type="AssertionError" message="Тест не пройшов через таймаут: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7b08854]
+	(No symbol) [0x0x7ff6d7b08b1c]
+	(No symbol) [0x0x7ff6d7b5c927]
+	(No symbol) [0x0x7ff6d7b3126f]
+	(No symbol) [0x0x7ff6d7b5968a]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+"><![CDATA[Traceback (most recent call last):
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 31, in test_01_bot_initialization
+    search_input = self.wait.until(
+                   ^^^^^^^^^^^^^^^^
+  File "C:\Users\gnaza\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\support\wait.py", line 101, in until
+    raise TimeoutException(message, screen, stacktrace)
+selenium.common.exceptions.TimeoutException: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7b08854]
+	(No symbol) [0x0x7ff6d7b08b1c]
+	(No symbol) [0x0x7ff6d7b5c927]
+	(No symbol) [0x0x7ff6d7b3126f]
+	(No symbol) [0x0x7ff6d7b5968a]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 73, in test_02_set_group_command
+    self.test_01_bot_initialization()
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 65, in test_01_bot_initialization
+    self.fail(f"Тест не пройшов через таймаут: {str(e)}")
+AssertionError: Тест не пройшов через таймаут: Message: 
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7b08854]
+	(No symbol) [0x0x7ff6d7b08b1c]
+	(No symbol) [0x0x7ff6d7b5c927]
+	(No symbol) [0x0x7ff6d7b3126f]
+	(No symbol) [0x0x7ff6d7b5968a]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+
+]]></failure>
+		<system-out><![CDATA[✓ Відкрито Telegram Web
+]]></system-out>
+	</testcase>
+	<testcase classname="TelegramBotSmokeTests" name="test_03_today_schedule_command" time="14.180" timestamp="2025-10-21T18:31:34" file="tests\test_telegram_bot_smoke.py" line="97">
+		<!--Тест перегляду розкладу командою /today-->
+		<error type="InvalidSessionIdException" message="Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=141.0.7390.108)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7a9c145]
+	(No symbol) [0x0x7ff6d7ac177a]
+	(No symbol) [0x0x7ff6d7b38b06]
+	(No symbol) [0x0x7ff6d7b58fa2]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+"><![CDATA[Traceback (most recent call last):
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 103, in test_03_today_schedule_command
+    self.test_02_set_group_command()
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 73, in test_02_set_group_command
+    self.test_01_bot_initialization()
+  File "d:\University\telegrambot\tests\test_telegram_bot_smoke.py", line 31, in test_01_bot_initialization
+    search_input = self.wait.until(
+                   ^^^^^^^^^^^^^^^^
+  File "C:\Users\gnaza\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\support\wait.py", line 92, in until
+    value = method(self._driver)
+            ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gnaza\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\support\expected_conditions.py", line 80, in _predicate
+    return driver.find_element(*locator)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gnaza\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 740, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\gnaza\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\remote\webdriver.py", line 346, in execute
+    self.error_handler.check_response(response)
+  File "C:\Users\gnaza\AppData\Local\Programs\Python\Python311\Lib\site-packages\selenium\webdriver\remote\errorhandler.py", line 229, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.InvalidSessionIdException: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=141.0.7390.108)
+Stacktrace:
+	GetHandleVerifier [0x0x7ff6d7d2e9e5+80021]
+	GetHandleVerifier [0x0x7ff6d7d2ea40+80112]
+	(No symbol) [0x0x7ff6d7ab060f]
+	(No symbol) [0x0x7ff6d7a9c145]
+	(No symbol) [0x0x7ff6d7ac177a]
+	(No symbol) [0x0x7ff6d7b38b06]
+	(No symbol) [0x0x7ff6d7b58fa2]
+	(No symbol) [0x0x7ff6d7b31003]
+	(No symbol) [0x0x7ff6d7af95d1]
+	(No symbol) [0x0x7ff6d7afa3f3]
+	GetHandleVerifier [0x0x7ff6d7fedd8d+2960445]
+	GetHandleVerifier [0x0x7ff6d7fe804a+2936570]
+	GetHandleVerifier [0x0x7ff6d8008a87+3070263]
+	GetHandleVerifier [0x0x7ff6d7d484ce+185214]
+	GetHandleVerifier [0x0x7ff6d7d4ff1f+216527]
+	GetHandleVerifier [0x0x7ff6d7d37c24+117460]
+	GetHandleVerifier [0x0x7ff6d7d37ddf+117903]
+	GetHandleVerifier [0x0x7ff6d7d1dcb8+11112]
+	BaseThreadInitThunk [0x0x7ff86749e8d7+23]
+	RtlUserThreadStart [0x0x7ff868b2c53c+44]
+
+]]></error>
+		<system-out><![CDATA[✓ Відкрито Telegram Web
+]]></system-out>
+	</testcase>
+</testsuite>
